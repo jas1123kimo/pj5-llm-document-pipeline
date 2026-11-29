@@ -60,7 +60,7 @@ class OfflineProcessor:
         if not any(w in groups[category] for w in words):
             category = "other"
         return {"category": category, "summary": text[:500],
-                "keywords": list(dict.fromkeys(w for w in words if len(w) > 3))[:8]}
+                "keywords": list(dict.fromkeys(w for w in words if 4 <= len(w) <= 80))[:8]}
 
     def embed(self, texts):
         vectors = []
