@@ -1,0 +1,3 @@
+DEMO-01 fictional timing troubleshooting guide
+
+Inspect setup and hold slack, WNS and TNS, and verify the timing constraints and RC corners. Review the affected path groups before changing routing. This is teaching data, not authoritative chip documentation.
